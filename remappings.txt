@@ -1,0 +1,12 @@
+@chainlink/contracts-ccip/=src/@chainlink/contracts-ccip/
+@chainlink/contracts/=src/@chainlink/contracts/
+@layerzerolabs/lz-evm-messagelib-v2/=src/@layerzerolabs/lz-evm-messagelib-v2/
+@layerzerolabs/lz-evm-protocol-v2/=src/@layerzerolabs/lz-evm-protocol-v2/
+@layerzerolabs/oapp-evm/=src/@layerzerolabs/oapp-evm/
+@layerzerolabs/oft-evm/=src/@layerzerolabs/oft-evm/
+@layerzerolabs/test-devtools-evm-hardhat/=src/@layerzerolabs/test-devtools-evm-hardhat/
+@openzeppelin/contracts-upgradeable/=src/@openzeppelin/contracts-upgradeable/
+@openzeppelin/contracts/=src/@openzeppelin/contracts/
+contracts/=src/contracts/
+solidity-bytes-utils/=src/solidity-bytes-utils/
+solmate/=src/solmate/

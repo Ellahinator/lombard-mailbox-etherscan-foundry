@@ -1,0 +1,14 @@
+{
+  "asset_name": "Mailbox",
+  "address": "0x964677F337d6528d659b1892D0045B8B27183fc0",
+  "etherscan_url": "https://etherscan.io/address/0x964677F337d6528d659b1892D0045B8B27183fc0#code",
+  "contract_name": "TransparentUpgradeableProxy",
+  "compiler_version": "v0.8.24+commit.e11b9ed9",
+  "implementation_address": "0x052359563d104867a42c48cb7e688b1af22f0080",
+  "file_count": 229,
+  "foundry_build": {
+    "status": "success",
+    "exit_code": 0,
+    "summary_tail": "  |         ^^^^\n  |\n  = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import\n\nnote[asm-keccak256]: use of inefficient hashing mechanism; consider using inline assembly\n   --> src/contracts/LBTC/BridgeTokenAdapter.sol:383:30\n    |\n383 |         bytes32 legacyHash = keccak256(rawPayload[4:]); // TODO: remove when bascule support sha256\n    |                              ^^^^^^^^^^^^^^^^^^^^^^^^^\n    |\n    = help: https://book.getfoundry.sh/reference/forge/forge-lint#asm-keccak256\n\nnote[asm-keccak256]: use of inefficient hashing mechanism; consider using inline assembly\n   --> src/contracts/LBTC/NativeLBTC.sol:483:30\n    |\n483 |         bytes32 legacyHash = keccak256(payload[4:]); // TODO: remove when bascule support sha256\n    |                              ^^^^^^^^^^^^^^^^^^^^^^\n    |\n    = help: https://book.getfoundry.sh/reference/forge/forge-lint#asm-keccak256\n"
+  }
+}
